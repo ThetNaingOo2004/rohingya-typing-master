@@ -1,0 +1,16 @@
+{
+  "name": "Ruáingga Type Master — Hanifi Rohingya Keyboard & Typing Game",
+  "short_name": "Type Master",
+  "description": "Learn to touch-type Hanifi Rohingya with animated dual-hand Mavis Beacon guidance, 10 campaign lessons, Glyph Rain arcade game, and Speed Race.",
+  "start_url": "./trainer.html",
+  "display": "standalone",
+  "background_color": "#f1f5f4",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%230f766e'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-size='112' fill='white'%3E%F0%90%B4%8C%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

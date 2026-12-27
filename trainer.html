@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="rhg" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ruáingga Type Master — Hanifi Rohingya Typing Game &amp; Mavis-Style Hand Tutor</title>
+  <meta name="description" content="Learn to touch-type Hanifi Rohingya (Unicode U+10D00–U+10D3F) with animated dual-hand Mavis Beacon guidance, 10 campaign lessons, Glyph Rain arcade game, and Speed Race mode." />
+  <meta property="og:title" content="Ruáingga Type Master — Hanifi Rohingya Typing Game" />
+  <meta property="og:description" content="Interactive Hanifi Rohingya typing game with animated dual-hand finger guidance, 10 lessons, arcade mode, and speed race." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0f766e" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-size='38' fill='white'%3E%F0%90%B4%8C%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Hanifi+Rohingya:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/trainer.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Top HUD -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">𐴌</div>
+        <div>
+          <h1>Ruáingga Type Master</h1>
+          <div class="brand-sub">
+            <span class="rhg-inline">𐴌𐴟𐴇𐴥𐴝𐴚𐴒𐴙𐴝</span>
+            <span>· Touch-Typing Game &amp; Hand Tutor</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <button class="xp-pill" id="openBadges" type="button" title="View profile, rank & achievements">
+          <span class="xp-rank-icon" id="xpRankIcon">🌱</span>
+          <div class="xp-meta">
+            <div class="xp-line">
+              <span id="xpRankName">Lv.1 Novice</span>
+              <span id="xpPoints">0 XP</span>
+            </div>
+            <div class="xp-bar"><div class="xp-fill" id="xpFill" style="width:0%"></div></div>
+          </div>
+        </button>
+
+        <span class="streak-pill" id="streakPill" title="Daily practice streak">🔥 0d</span>
+
+        <nav class="nav-pills" aria-label="App switcher">
+          <a class="nav-pill" href="index.html">Keyboard</a>
+          <a class="nav-pill active" href="trainer.html">Type Master</a>
+        </nav>
+
+        <button class="btn" id="toggleTheme" type="button" title="Switch theme">🌙</button>
+      </div>
+    </header>
+
+    <!-- Mode Switcher & View Toggles -->
+    <section class="mode-bar">
+      <div class="mode-tabs" role="tablist">
+        <button class="mode-tab active" data-mode="lessons" type="button">🎓 Campaign (10)</button>
+        <button class="mode-tab" data-mode="rain" type="button">🚀 Glyph Rain</button>
+        <button class="mode-tab" data-mode="race" type="button">🏁 Speed Race</button>
+      </div>
+
+      <div class="mode-controls">
+        <span id="lessonControls">
+          <button class="btn" id="openCustom" type="button">✎ Custom Text</button>
+        </span>
+        <span id="raceControls" class="hidden" style="display:inline-flex;align-items:center;gap:6px">
+          <label for="botSelect" style="font-size:0.78rem;font-weight:700;color:var(--text-muted)">Ghost:</label>
+          <select id="botSelect" class="btn">
+            <option value="14">Easy (14 WPM)</option>
+            <option value="22" selected>Medium (22 WPM)</option>
+            <option value="32">Fast (32 WPM)</option>
+            <option value="45">Pro (45 WPM)</option>
+          </select>
+        </span>
+        <span id="rainControls" class="hidden"></span>
+
+        <button class="btn is-active" id="toggleHands" type="button" title="Cycle hand guide: ON / Ghost / OFF">🤲 Hands: ON</button>
+        <button class="btn is-active" id="toggleZones" type="button" title="Toggle finger color zones">🎨 Zones: ON</button>
+        <button class="btn is-active" id="toggleSound" type="button" title="Toggle sound effects">🔊 Sound</button>
+      </div>
+    </section>
+
+    <!-- Campaign Lesson Grid -->
+    <section class="lessons-strip" id="lessonsStrip" aria-label="Campaign lessons"></section>
+
+    <!-- Active Stage Card -->
+    <section class="stage-card">
+      <div class="stats-bar" id="statsBar"></div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+      <!-- Finger & Next Key Banner -->
+      <div class="guide-banner" id="guideBanner"></div>
+
+      <!-- Speed Race Track -->
+      <div class="race-track hidden" id="raceTrack">
+        <div class="lane">
+          <div class="lane-fill player" id="playerFill"></div>
+          <span class="lane-racer" id="playerRacer">🚀</span>
+          <span class="lane-tag" id="playerWpmLbl">You · 0 WPM</span>
+          <span class="lane-finish">🏁</span>
+        </div>
+        <div class="lane">
+          <div class="lane-fill bot" id="botFill"></div>
+          <span class="lane-racer" id="botRacer">🤖</span>
+          <span class="lane-tag" id="botLabel">Ghost · 22 WPM</span>
+          <span class="lane-finish">🏁</span>
+        </div>
+      </div>
+
+      <!-- Lesson & Race Prompt -->
+      <div class="prompt-wrap" id="promptWrap">
+        <div class="prompt" id="prompt" dir="rtl"></div>
+      </div>
+
+      <!-- Glyph Rain Arcade Arena -->
+      <div class="rain-stage hidden" id="rainStage">
+        <div class="rain-shield"></div>
+        <div class="rain-overlay" id="rainOverlay"></div>
+      </div>
+    </section>
+
+    <!-- Classic ANSI Rohingya Keyboard + Mavis Beacon Translucent Hands -->
+    <section class="kb-card show-zones" id="kbCard" aria-label="Animated hand position keyboard guide">
+      <div class="kb-header-row">
+        <span class="kb-title-left">Rohingya Keyboard · Mavis-Style Hand Guide</span>
+        <span class="kb-title-right">𐴌𐴟𐴇𐴥𐴝𐴚𐴒𐴙𐴝</span>
+      </div>
+
+      <div class="kb-stage" id="kbStage">
+        <svg class="hands-overlay" id="handsSvg" aria-hidden="true"></svg>
+      </div>
+
+      <div class="zone-legend" id="zoneLegend"></div>
+    </section>
+
+    <footer>
+      Rest your left fingers on <strong>A S D F</strong>, right fingers on <strong>J K L ;</strong>, and thumbs on <strong>Space</strong>. Press <strong>Esc</strong> to restart anytime. Progress, XP, high scores &amp; badges save automatically in your browser.
+    </footer>
+  </div>
+
+  <!-- Result Modal -->
+  <div class="modal-backdrop" id="resultModal" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div class="result-stars" id="resultStars">★★★</div>
+      <div class="result-title" id="resultTitle">Lesson Complete!</div>
+      <div class="result-sub" id="resultSub"></div>
+      <div>
+        <span class="record-badge" id="recordBadge" style="display:none">🏆 New Personal Best!</span>
+        <span class="xp-gain-badge" id="xpGainBadge">+0 XP</span>
+      </div>
+
+      <div class="result-grid">
+        <div class="result-stat"><div class="big" id="resWpm">0</div><div class="lbl">WPM</div></div>
+        <div class="result-stat"><div class="big" id="resAcc">100%</div><div class="lbl">Accuracy</div></div>
+        <div class="result-stat"><div class="big" id="resTime">0:00</div><div class="lbl">Time</div></div>
+        <div class="result-stat"><div class="big" id="resCombo">0</div><div class="lbl">Best Combo</div></div>
+      </div>
+
+      <div class="sparkline-wrap">
+        <div class="sparkline-label">Speed Curve (WPM over time)</div>
+        <canvas id="wpmChart"></canvas>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn" id="btnRetryModal" type="button">↺ Play Again</button>
+        <button class="btn btn-primary" id="btnNextModal" type="button">Next Lesson →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Profile & Badges Modal -->
+  <div class="modal-backdrop" id="badgesModal" role="dialog" aria-modal="true">
+    <div class="modal wide">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+        <h2 style="font-size:1.1rem;font-weight:800">Player Profile &amp; Achievements</h2>
+        <div style="display:flex;gap:6px">
+          <button class="btn" id="btnResetAll" type="button">Reset Progress</button>
+          <button class="btn btn-primary" id="closeBadges" type="button">Close</button>
+        </div>
+      </div>
+      <div id="profileSummary"></div>
+      <div class="badge-grid" id="badgeGrid"></div>
+    </div>
+  </div>
+
+  <!-- Custom Text Modal -->
+  <div class="modal-backdrop" id="customModal" role="dialog" aria-modal="true">
+    <div class="modal wide">
+      <h2 style="font-size:1.05rem;font-weight:800">Practice Custom Rohingya Text</h2>
+      <p style="font-size:0.82rem;color:var(--text-muted);margin-top:4px">
+        Paste any Hanifi Rohingya text below (e.g., from the <a href="index.html" style="color:var(--accent)">Free-Type Keyboard</a>) to practice with animated hands!
+      </p>
+      <textarea class="custom-textarea" id="customInput" dir="rtl" placeholder="𐴌𐴟𐴇𐴥𐴝𐴚𐴒𐴙𐴝 ..."></textarea>
+      <div class="modal-actions" style="justify-content:flex-end">
+        <button class="btn" id="closeCustom" type="button">Cancel</button>
+        <button class="btn btn-primary" id="startCustom" type="button">Start Practicing</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/hands.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

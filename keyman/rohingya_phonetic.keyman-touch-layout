@@ -1,0 +1,182 @@
+{
+  "phone": {
+    "font": "Noto Sans Hanifi Rohingya",
+    "layer": [
+      {
+        "id": "default",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              { "id": "U_10D1A", "text": "𐴚", "sk": [{ "id": "U_10D1B", "text": "𐴛" }] },
+              { "id": "U_10D16", "text": "𐴖", "sk": [{ "id": "U_10D17", "text": "𐴗" }] },
+              { "id": "U_10D20", "text": "𐴠" },
+              { "id": "U_10D0C", "text": "𐴌", "sk": [{ "id": "U_10D0D", "text": "𐴍" }] },
+              { "id": "U_10D03", "text": "𐴃", "sk": [{ "id": "U_10D04", "text": "𐴄" }] },
+              { "id": "U_10D18", "text": "𐴘", "sk": [{ "id": "U_10D19", "text": "𐴙" }] },
+              { "id": "U_10D1F", "text": "𐴟" },
+              { "id": "U_10D1E", "text": "𐴞" },
+              { "id": "U_10D21", "text": "𐴡" },
+              { "id": "U_10D02", "text": "𐴂" }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              { "id": "U_10D1D", "text": "𐴝", "sk": [{ "id": "U_10D00", "text": "𐴀" }] },
+              { "id": "U_10D0F", "text": "𐴏", "sk": [{ "id": "U_10D10", "text": "𐴐" }] },
+              { "id": "U_10D0A", "text": "𐴊", "sk": [{ "id": "U_10D0B", "text": "𐴋" }] },
+              { "id": "U_10D09", "text": "𐴉", "sk": [{ "id": "U_10D25", "text": "◌𐴥" }] },
+              { "id": "U_10D12", "text": "𐴒", "sk": [{ "id": "U_10D26", "text": "◌𐴦" }] },
+              { "id": "U_10D07", "text": "𐴇", "sk": [{ "id": "U_10D24", "text": "◌𐴤" }] },
+              { "id": "U_10D05", "text": "𐴅" },
+              { "id": "U_10D11", "text": "𐴑", "sk": [{ "id": "U_10D08", "text": "𐴈" }] },
+              { "id": "U_10D13", "text": "𐴓" }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              { "id": "K_SHIFT", "text": "⇧", "sp": 1, "width": 140, "nextlayer": "shift" },
+              { "id": "U_10D0E", "text": "𐴎", "sk": [{ "id": "U_10D27", "text": "◌𐴧" }] },
+              { "id": "U_10D08", "text": "𐴈", "sk": [{ "id": "U_10D22", "text": "𐴢" }] },
+              { "id": "U_10D06", "text": "𐴆" },
+              { "id": "U_10D1C", "text": "𐴜" },
+              { "id": "U_10D01", "text": "𐴁" },
+              { "id": "U_10D15", "text": "𐴕", "sk": [{ "id": "U_10D23", "text": "𐴣" }] },
+              { "id": "U_10D14", "text": "𐴔" },
+              { "id": "K_BKSP", "text": "⌫", "sp": 1, "width": 140 }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              { "id": "K_LOPT", "text": "𐴱𐴲𐴳", "sp": 1, "width": 150, "nextlayer": "numeric" },
+              { "id": "U_060C", "text": "،", "width": 100 },
+              { "id": "K_SPACE", "text": "𐴌𐴟𐴇𐴥𐴝𐴚𐴒𐴙𐴝", "width": 500 },
+              { "id": "U_061F", "text": "؟", "width": 100 },
+              { "id": "K_ENTER", "text": "↵", "sp": 1, "width": 150 }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shift",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              { "id": "U_10D1B", "text": "𐴛" },
+              { "id": "U_10D17", "text": "𐴗" },
+              { "id": "U_10D20", "text": "𐴠" },
+              { "id": "U_10D0D", "text": "𐴍" },
+              { "id": "U_10D04", "text": "𐴄" },
+              { "id": "U_10D19", "text": "𐴙" },
+              { "id": "U_10D1F", "text": "𐴟" },
+              { "id": "U_10D1E", "text": "𐴞" },
+              { "id": "U_10D21", "text": "𐴡" },
+              { "id": "U_10D02", "text": "𐴂" }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              { "id": "U_10D00", "text": "𐴀" },
+              { "id": "U_10D10", "text": "𐴐" },
+              { "id": "U_10D0B", "text": "𐴋" },
+              { "id": "U_10D25", "text": "◌𐴥" },
+              { "id": "U_10D26", "text": "◌𐴦" },
+              { "id": "U_10D24", "text": "◌𐴤" },
+              { "id": "U_10D05", "text": "𐴅" },
+              { "id": "U_10D08", "text": "𐴈" },
+              { "id": "U_10D13", "text": "𐴓" }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              { "id": "K_SHIFT", "text": "⬆", "sp": 2, "width": 140, "nextlayer": "default" },
+              { "id": "U_10D27", "text": "◌𐴧" },
+              { "id": "U_10D22", "text": "𐴢" },
+              { "id": "U_10D06", "text": "𐴆" },
+              { "id": "U_10D1C", "text": "𐴜" },
+              { "id": "U_10D01", "text": "𐴁" },
+              { "id": "U_10D23", "text": "𐴣" },
+              { "id": "U_10D14", "text": "𐴔" },
+              { "id": "K_BKSP", "text": "⌫", "sp": 1, "width": 140 }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              { "id": "K_LOPT", "text": "𐴱𐴲𐴳", "sp": 1, "width": 150, "nextlayer": "numeric" },
+              { "id": "U_061B", "text": "؛", "width": 100 },
+              { "id": "K_SPACE", "text": "𐴌𐴟𐴇𐴥𐴝𐴚𐴒𐴙𐴝", "width": 500 },
+              { "id": "U_002E", "text": ".", "width": 100 },
+              { "id": "K_ENTER", "text": "↵", "sp": 1, "width": 150 }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "numeric",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              { "id": "U_10D31", "text": "𐴱", "sk": [{ "id": "U_0031", "text": "1" }] },
+              { "id": "U_10D32", "text": "𐴲", "sk": [{ "id": "U_0032", "text": "2" }] },
+              { "id": "U_10D33", "text": "𐴳", "sk": [{ "id": "U_0033", "text": "3" }] },
+              { "id": "U_10D34", "text": "𐴴", "sk": [{ "id": "U_0034", "text": "4" }] },
+              { "id": "U_10D35", "text": "𐴵", "sk": [{ "id": "U_0035", "text": "5" }] },
+              { "id": "U_10D36", "text": "𐴶", "sk": [{ "id": "U_0036", "text": "6" }] },
+              { "id": "U_10D37", "text": "𐴷", "sk": [{ "id": "U_0037", "text": "7" }] },
+              { "id": "U_10D38", "text": "𐴸", "sk": [{ "id": "U_0038", "text": "8" }] },
+              { "id": "U_10D39", "text": "𐴹", "sk": [{ "id": "U_0039", "text": "9" }] },
+              { "id": "U_10D30", "text": "𐴰", "sk": [{ "id": "U_0030", "text": "0" }] }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              { "id": "U_0031", "text": "1" },
+              { "id": "U_0032", "text": "2" },
+              { "id": "U_0033", "text": "3" },
+              { "id": "U_0034", "text": "4" },
+              { "id": "U_0035", "text": "5" },
+              { "id": "U_0036", "text": "6" },
+              { "id": "U_0037", "text": "7" },
+              { "id": "U_0038", "text": "8" },
+              { "id": "U_0039", "text": "9" },
+              { "id": "U_0030", "text": "0" }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              { "id": "U_060C", "text": "،" },
+              { "id": "U_061B", "text": "؛" },
+              { "id": "U_061F", "text": "؟" },
+              { "id": "U_06D4", "text": "۔" },
+              { "id": "U_002E", "text": "." },
+              { "id": "U_0021", "text": "!" },
+              { "id": "U_003A", "text": ":" },
+              { "id": "U_002D", "text": "-" },
+              { "id": "K_BKSP", "text": "⌫", "sp": 1, "width": 150 }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              { "id": "K_LOPT", "text": "𐴀𐴁𐴂", "sp": 1, "width": 150, "nextlayer": "default" },
+              { "id": "U_0028", "text": "(", "width": 100 },
+              { "id": "K_SPACE", "text": "𐴌𐴟𐴇𐴥𐴝𐴚𐴒𐴙𐴝", "width": 500 },
+              { "id": "U_0029", "text": ")", "width": 100 },
+              { "id": "K_ENTER", "text": "↵", "sp": 1, "width": 150 }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

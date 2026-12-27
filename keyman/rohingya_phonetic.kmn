@@ -1,0 +1,80 @@
+c Hanifi Rohingya Phonetic Keyboard for Keyman Developer
+c Covers the complete Unicode Hanifi Rohingya block (U+10D00–U+10D27, U+10D30–U+10D39)
+c Compile with Keyman Developer to install on Windows, macOS, Linux, Android, iOS, and Web.
+
+store(&VERSION) '10.0'
+store(&NAME) 'Hanifi Rohingya Phonetic'
+store(&COPYRIGHT) 'MIT License'
+store(&KEYBOARDVERSION) '1.0'
+store(&TARGETS) 'any'
+c Optional: uncomment after generating an On-Screen Keyboard (.kvks) in Keyman Developer
+c store(&VISUALKEYBOARD) 'rohingya_phonetic.kvks'
+store(&LAYOUTFILE) 'rohingya_phonetic.keyman-touch-layout'
+store(&MESSAGE) 'Phonetic keyboard for the Hanifi Rohingya script (Unicode U+10D00–U+10D3F).'
+
+begin Unicode > use(main)
+
+group(main) using keys
+
+c ---- Digits (U+10D30–U+10D39) ----
++ [K_0] > U+10D30  c 𐴰 Digit Zero
++ [K_1] > U+10D31  c 𐴱 Digit One
++ [K_2] > U+10D32  c 𐴲 Digit Two
++ [K_3] > U+10D33  c 𐴳 Digit Three
++ [K_4] > U+10D34  c 𐴴 Digit Four
++ [K_5] > U+10D35  c 𐴵 Digit Five
++ [K_6] > U+10D36  c 𐴶 Digit Six
++ [K_7] > U+10D37  c 𐴷 Digit Seven
++ [K_8] > U+10D38  c 𐴸 Digit Eight
++ [K_9] > U+10D39  c 𐴹 Digit Nine
+
+c ---- Unshifted Letters & Vowels ----
++ [K_A] > U+10D1D  c 𐴝 Vowel A
++ [K_B] > U+10D01  c 𐴁 Letter Ba
++ [K_C] > U+10D06  c 𐴆 Letter Ca
++ [K_D] > U+10D0A  c 𐴊 Letter Da
++ [K_E] > U+10D20  c 𐴠 Vowel E
++ [K_F] > U+10D09  c 𐴉 Letter Fa
++ [K_G] > U+10D12  c 𐴒 Letter Ga
++ [K_H] > U+10D07  c 𐴇 Letter Ha
++ [K_I] > U+10D1E  c 𐴞 Vowel I
++ [K_J] > U+10D05  c 𐴅 Letter Ja
++ [K_K] > U+10D11  c 𐴑 Letter Ka
++ [K_L] > U+10D13  c 𐴓 Letter La
++ [K_M] > U+10D14  c 𐴔 Letter Ma
++ [K_N] > U+10D15  c 𐴕 Letter Na
++ [K_O] > U+10D21  c 𐴡 Vowel O
++ [K_P] > U+10D02  c 𐴂 Letter Pa
++ [K_Q] > U+10D1A  c 𐴚 Letter Nga
++ [K_R] > U+10D0C  c 𐴌 Letter Ra
++ [K_S] > U+10D0F  c 𐴏 Letter Sa
++ [K_T] > U+10D03  c 𐴃 Letter Ta
++ [K_U] > U+10D1F  c 𐴟 Vowel U
++ [K_V] > U+10D1C  c 𐴜 Letter Va
++ [K_W] > U+10D16  c 𐴖 Letter Wa
++ [K_X] > U+10D08  c 𐴈 Letter Kha
++ [K_Y] > U+10D18  c 𐴘 Letter Ya
++ [K_Z] > U+10D0E  c 𐴎 Letter Za
+
+c ---- Shifted Letters, Marks & Tone Signs ----
++ [SHIFT K_A] > U+10D00  c 𐴀 Letter A (vowel carrier)
++ [SHIFT K_D] > U+10D0B  c 𐴋 Letter Dda
++ [SHIFT K_F] > U+10D25  c ◌𐴥 Sign Tahala (long falling tone)
++ [SHIFT K_G] > U+10D26  c ◌𐴦 Sign Tana (long rising tone)
++ [SHIFT K_H] > U+10D24  c ◌𐴤 Sign Harbahay (short high tone)
++ [SHIFT K_K] > U+10D08  c 𐴈 Letter Kha (alternate)
++ [SHIFT K_N] > U+10D23  c 𐴣 Mark Na Khonna (nasalization)
++ [SHIFT K_Q] > U+10D1B  c 𐴛 Letter Nya
++ [SHIFT K_R] > U+10D0D  c 𐴍 Letter Rra
++ [SHIFT K_S] > U+10D10  c 𐴐 Letter Sha
++ [SHIFT K_T] > U+10D04  c 𐴄 Letter Tta
++ [SHIFT K_W] > U+10D17  c 𐴗 Letter Kinna Wa
++ [SHIFT K_X] > U+10D22  c 𐴢 Mark Sakin (sukun)
++ [SHIFT K_Y] > U+10D19  c 𐴙 Letter Kinna Ya
++ [SHIFT K_Z] > U+10D27  c ◌𐴧 Sign Tassi (gemination)
+
+c ---- RTL Punctuation ----
++ [K_COMMA] > U+060C           c ، Arabic comma
++ [K_COLON] > U+061B           c ؛ Arabic semicolon
++ [SHIFT K_SLASH] > U+061F     c ؟ Arabic question mark
++ [K_PERIOD] > '.'             c . Period
