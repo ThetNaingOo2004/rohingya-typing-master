@@ -4,7 +4,7 @@ A complete, publish-ready **Hanifi Rohingya Unicode (U+10D00–U+10D3F)** keyboa
 
 ## What's Included
 
-1. **`trainer.html` — Ruáingga Type Master (Flagship Typing Game & Hand Tutor)**
+1. **`index.html` — Ruáingga Type Master (Flagship Typing Game & Hand Tutor)**
    - **Translucent Dual-Hand SVG Guide (Mavis Beacon style):** Dynamically tracks exact DOM key coordinates, animates each individual finger onto the target keycap, uses **opposite-hand Shift** (`Left Pinky ↔ Right Shift`, `Right Pinky ↔ Left Shift`), and offers `ON` / `Ghost` / `OFF` modes.
    - **Classic ANSI Rohingya Keyboard:** Crisp rounded keys with bottom-left Latin hints, centered Hanifi Rohingya glyphs, top-right Shift previews, home-row bumps (`F`/`J`), and toggleable **10-finger color zones**.
    - **3 Game Modes:**
@@ -12,7 +12,7 @@ A complete, publish-ready **Hanifi Rohingya Unicode (U+10D00–U+10D3F)** keyboa
      - **🚀 Glyph Rain Arcade:** Falling glowing Hanifi Rohingya orbs, 3 lives, combo multiplier (`x1`–`x5`), wave progression, golden slow-mo/heart power orbs, laser spark bursts, and local high scores.
      - **🏁 Speed Race:** Race your rocket against a Pace Ghost (`14`, `22`, `32`, or `45 WPM`) along a live race track.
    - **Gamification:** XP & 8 Ranks (*Novice → Grandmaster*), Daily Streak, Combo Flames, Confetti bursts, Procedural Web Audio sounds, and **12 unlockable Badges** saved in `localStorage`.
-2. **`index.html` — Free-Type Hanifi Rohingya Web Keyboard**
+2. **`keyboard.html` — Free-Type Hanifi Rohingya Web Keyboard**
    - Phonetic physical typing, 3 on-screen layouts (Phonetic, Hanifi Alphabet RTL, Numbers & Punctuation), quick vowels/marks strip, full 50-character chart modal, Copy, UTF-8 `.txt` download, Undo/Redo, font size controls, and synced Light/Dark theme.
 3. **`keyman/` — System Keyboard Source Files (Keyman Developer)**
    - `rohingya_phonetic.kmn` (55 mapping rules for Windows, macOS, Linux, Android, iOS, Web)
@@ -25,7 +25,8 @@ A complete, publish-ready **Hanifi Rohingya Unicode (U+10D00–U+10D3F)** keyboa
 
 No build step or server is required — all paths are relative and work over both `file://` and `https://`:
 
-- **GitHub Pages:** Push this folder to a GitHub repo → **Settings → Pages → Deploy from branch (`main`, `/root`)**. Your game goes live at `https://<user>.github.io/<repo>/trainer.html` (tip: rename `trainer.html` to `index.html` if you want the game as your main landing page, and rename the free-type keyboard to `keyboard.html`).
+- **Live Demo (Vercel):** <https://rohingya-typing-master.vercel.app>
+- **GitHub Pages:** Push this folder to a GitHub repo → **Settings → Pages → Deploy from branch (`main`, `/root`)**. Your game goes live at `https://<user>.github.io/<repo>/`.
 - **Netlify Drop:** Drag and drop the `rohingya-keyboard` folder onto <https://app.netlify.com/drop>.
 - **Cloudflare Pages / Vercel:** Connect your GitHub repo with **No build command** and output directory `.`.
 

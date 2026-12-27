@@ -1,5 +1,5 @@
 {
-  "rewrites": [
-    { "source": "/", "destination": "/trainer.html" }
+  "redirects": [
+    { "source": "/trainer.html", "destination": "/", "permanent": false }
   ]
 }
